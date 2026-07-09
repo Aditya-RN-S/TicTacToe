@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="Tic-toc-toe:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Tic_toc_toe_jar</output-path>
+    <root id="archive" name="Tic-toc-toe.jar">
+      <element id="module-output" name="Tic-toc-toe" />
+    </root>
+  </artifact>
+</component>
